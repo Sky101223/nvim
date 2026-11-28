@@ -2,26 +2,22 @@ Sky = Sky or {}
 -- require 'core.snippets'
 
 vim.diagnostic.config {
-  underline = true,
-  virtual_text = {
-    spacing = 4,
-    prefix = '',
-    source = 'if_many',
-  },
+  underline = false,
+  virtual_text = false,
   update_in_insert = false,
   float = {
     enabled = true,
     severity_sort = true,
     source = 'if_many',
-    border = 'single',
+    border = 'rounded',
   },
   severity_sort = true,
   signs = {
     text = {
-      [vim.diagnostic.severity.ERROR] = '', -- E
-      [vim.diagnostic.severity.WARN] = '', -- W
-      [vim.diagnostic.severity.INFO] = '', -- I
-      [vim.diagnostic.severity.HINT] = '', -- H
+      [vim.diagnostic.severity.ERROR] = '󰯸 ', -- E
+      [vim.diagnostic.severity.WARN] = '󰰮 ', -- W
+      [vim.diagnostic.severity.INFO] = '󰰄 ', -- I
+      [vim.diagnostic.severity.HINT] = '󰰁 ', -- H
     },
     numhl = {
       [vim.diagnostic.severity.ERROR] = 'ErrorMsg',
