@@ -1,4 +1,13 @@
-require('gitsigns').setup() -- Gitsigns
+require('gitsigns').setup {
+  signs = {
+    add = { text = '│' },
+    change = { text = '│' },
+  },
+  signs_staged = {
+    add = { text = '│' },
+    change = { text = '│' },
+  },
+} -- Gitsigns
 require 'packages.config.snacks' -- Snacks
 require 'packages.config.mini' -- Mini
 require 'packages.config.oil' -- Oil

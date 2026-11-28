@@ -15,8 +15,8 @@ vim.o.shiftwidth = 2
 vim.opt.termguicolors = true
 
 -- Make line numbers default
-vim.opt.relativenumber = true
-vim.opt.number = true
+vim.opt.relativenumber = false
+vim.opt.number = false
 vim.opt.signcolumn = 'yes'
 vim.opt.numberwidth = 4
 
