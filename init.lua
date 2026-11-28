@@ -1,6 +1,6 @@
 Sky = {}
 
-Sky.theme = 'catppuccin' --  Current theme
+Sky.theme = 'tokyonight' --  Current theme
 
 -- Basic Configuration & LSP
 for _, core_file in ipairs(require 'core') do

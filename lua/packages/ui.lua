@@ -14,6 +14,8 @@ Sky.colorscheme = function(theme)
     require 'packages.config.nord' -- Nord
   elseif theme == 'everforest' then
     require 'packages.config.everforest' -- Everforest
+  elseif theme == 'tokyonight' then
+    require 'packages.config.tokyonight' -- Tokyonight
   end
 
   -- Set color
