@@ -23,5 +23,5 @@ Sky.colorscheme = function(theme)
   vim.cmd.hi 'statusline guibg=NONE'
 
   -- Lualine
-  -- require 'packages.config.lualine'
+  require 'packages.config.lualine'
 end
